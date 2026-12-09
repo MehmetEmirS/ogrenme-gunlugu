@@ -6,3 +6,4 @@ Bu depo, Bilgisayar Mühendisliğine Giriş dersi kapsamında öğrendiğim teme
 
 | Tarih | Konu | Not dosyası |
 |---|---|---|
+| 10.12.2026 | İkili (Binary) Sayı Sistemi | [sayisistemleri/ikili-sayi-sistemi.md](sayisistemleri/ikili-sayi-sistemi.md) |
